@@ -2,7 +2,7 @@ The dashboard is comprised of several elements. This component is one of those a
 
 To get a good idea of how these components that deal with image storage work, have a look at the video by Net Ninja in the Traversy Media channel. [video](https://youtu.be/vUe91uOx7R0)
 
-This component needs review to clean up the code. As of now, here is how it works. It uses two hooks that handle most of the firebase logic. The [[Hooks useStorage]] and the [[Hooks useFirestore]] A progress bar component. The main component has the input for the file. First lets look at the useStorage hook.
+This component needs review to clean up the code. As of now, here is how it works. It uses two hooks that handle most of the firebase logic. The [[useStorage | Hooks useStorage]] and the [[useFirestore | Hooks useFirestore]] A progress bar component. The main component has the input for the file. First lets look at the useStorage hook.
 
 
 
